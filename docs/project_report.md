@@ -3,13 +3,13 @@
 ## Academic Project Report
 
 **Student name:** [Enter student name]  
-**Registration number:** [Enter registration number]  
+**USN:** [Enter USN]  
 **Department:** [Enter department]  
-**Institution:** [Enter institution name]  
-**Project guide:** [Enter guide name]  
+**Institution:** [Enter institution]  
+**Project guide:** [Enter project guide]  
 **Academic year:** [Enter academic year]
 
-> Replace bracketed cover-page fields with verified information before submission. This report describes the implementation currently present in the project files; proposed work is identified separately from implemented functionality.
+> Fill in the cover-page fields with verified information before submission. This report describes the implementation currently present in the project files; proposed work is identified separately from implemented functionality.
 
 ## Abstract
 
@@ -324,18 +324,18 @@ Generated code was reviewed against the project requirements and source files. P
 
 ## 16. Git and GitHub Workflow
 
-Git is part of the project technology stack. The following is a suggested workflow for maintaining and publishing the work; it does not claim that a remote repository has already been created or configured:
+Git is part of the project technology stack. The following workflow shows how to review and commit project changes, including the root-level screenshots folder:
 
 ```powershell
 git status
-git add README.md requirements.txt backend frontend tests docs .gitignore parking.db
+git add README.md requirements.txt backend frontend tests docs screenshots .gitignore parking.db
 git commit -m "Build campus parking slot manager"
 ```
 
-The project is published on GitHub. Its configured remote is `origin`; the repository URL is:
+The configured Git remote is `origin`. A `git remote -v` check returned the following fetch and push URL:
 
 ```powershell
-git remote -v
+https://github.com/Bibek-111/campus-parking-slot-manager.git
 ```
 
 Before sharing the repository, verify that `.env`, `venv/`, Python caches, and `.pytest_cache/` are excluded. The project database is intentionally not ignored.

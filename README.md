@@ -77,7 +77,8 @@ campus_parking_slot_manager/
 ├── tests/
 │   └── test_api.py       # FastAPI endpoint tests with a temporary database
 ├── docs/
-│   └── ai_prompt_log.md  # AI development prompt and review log
+│   ├── ai_prompt_log.md  # AI development prompt and review log
+│   └── project_report.md # Academic project report
 ├── parking.db            # SQLite database created in the project root
 ├── requirements.txt      # Python dependencies
 ├── README.md
@@ -207,8 +208,46 @@ The tests create a separate temporary SQLite database for each test, override th
 
 ## Screenshots
 
-No screenshots have been added yet. Add genuine screenshots here after capturing the running application.
+### Application Dashboard
+
+![Application Dashboard](screenshots/01-dashboard.png)
+
+### Dashboard Overview
+
+![Dashboard Overview](screenshots/02-dashboard.png)
+
+### Add Parking Slot
+
+![Add Parking Slot](screenshots/03-add-slot.png)
+
+### Add Parking Slot Validation
+
+![Add Parking Slot Validation](screenshots/04-add-slot.png)
+
+### View Parking Slots
+
+![View Parking Slots](screenshots/05-view-slots.png)
+
+### Update Parking Slot
+
+![Update Parking Slot](screenshots/06-update-slot.png)
+
+### Delete Parking Slot
+
+![Delete Parking Slot](screenshots/07-delete-slot.png)
+
+### Occupancy Chart
+
+![Zone-wise Occupancy Chart](screenshots/08-occupancy.png)
+
+### GitHub Repository
+
+![GitHub Repository](screenshots/09-github-repo.png)
+
+### Commit History
+
+![Git Commit History](screenshots/10-commits.png)
 
 ## GitHub repository
 
-No GitHub repository URL has been provided. Add the repository link here after the project has been published.
+[https://github.com/Bibek-111/campus-parking-slot-manager](https://github.com/Bibek-111/campus-parking-slot-manager)
